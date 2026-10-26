@@ -22,7 +22,9 @@
 
 	$: projectIndex = slugToIndex[slug];
 	$: projectNumber = projectIndex === undefined ? null : projectIndex + 1;
-	const selectedWorkHref = '/#selected-work';
+	$: isClientSite = slug === 'tall-poppies' || slug === 'torque-sphere';
+	$: backHref = isClientSite ? '/#websites' : '/#selected-work';
+	$: backLabel = isClientSite ? m.project_backToClientWork() : m.project_backToSelectedWork();
 
 	$: translatedProject =
 		projectNumber == null
@@ -91,8 +93,8 @@
 {#if translatedProject}
 	<ProjectDetail>
 		<div class="project-detail__hero">
-			<a class="project-detail__back" href={selectedWorkHref}>
-				← {m.project_backToSelectedWork()}
+			<a class="project-detail__back" href={backHref}>
+				← {backLabel}
 			</a>
 			<h1 class="project-detail__headline">
 				{translatedProject.extendedTitle || translatedProject.title}

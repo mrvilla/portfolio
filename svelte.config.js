@@ -35,6 +35,8 @@ const config = {
 					'/portfolio/consus',
 					'/portfolio/cemex',
 					'/portfolio/qualmity',
+					'/portfolio/tall-poppies',
+					'/portfolio/torque-sphere',
 					'/lab/engineering',
 					'/lab/engineering/002',
 					'/lab/creative',

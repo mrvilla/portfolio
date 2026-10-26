@@ -2,6 +2,7 @@
 	import m from '$lib/messages.js';
 	import PortfolioAssistant from '$lib/components/PortfolioAssistant/PortfolioAssistant.svelte';
 	import SelectedWork from '$lib/components/SelectedWork/SelectedWork.svelte';
+	import ClientWork from '$lib/components/ClientWork/ClientWork.svelte';
 	import Lab from '$lib/components/Lab/Lab.svelte';
 </script>
 
@@ -24,6 +25,8 @@
 	</div>
 
 	<SelectedWork />
+
+	<ClientWork />
 
 	<Lab />
 
