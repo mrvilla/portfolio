@@ -6,14 +6,14 @@ export const THEME_DARK = 'dark';
 export const THEME_LIGHT = 'light';
 
 function readStoredTheme() {
-	if (!browser) return THEME_DARK;
+	if (!browser) return THEME_LIGHT;
 
 	const stored = localStorage.getItem(THEME_STORAGE_KEY);
 	if (stored === THEME_LIGHT || stored === THEME_DARK) {
 		return stored;
 	}
 
-	return window.matchMedia('(prefers-color-scheme: light)').matches ? THEME_LIGHT : THEME_DARK;
+	return THEME_LIGHT;
 }
 
 export function applyTheme(theme) {
@@ -23,7 +23,7 @@ export function applyTheme(theme) {
 }
 
 function createThemeStore() {
-	const { subscribe, set: setStore, update } = writable(THEME_DARK);
+	const { subscribe, set: setStore, update } = writable(THEME_LIGHT);
 
 	return {
 		subscribe,
