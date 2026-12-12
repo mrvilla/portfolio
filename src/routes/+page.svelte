@@ -5,6 +5,7 @@
 <svelte:head>
 	<title>iamevilla</title>
 	<link rel="prefetch" href="/images/profile.jpg" as="image" />
+	<link rel="prefetch" href="/images/hero-poster.jpg" as="image" />
 	<link rel="prefetch" href="/images/laptop_working.jpg" as="image" />
 </svelte:head>
 

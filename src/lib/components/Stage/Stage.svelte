@@ -4,10 +4,28 @@
 	import SelectedWork from '$lib/components/SelectedWork/SelectedWork.svelte';
 	import ClientWork from '$lib/components/ClientWork/ClientWork.svelte';
 	import Lab from '$lib/components/Lab/Lab.svelte';
+	import HeroReel from './HeroReel.svelte';
 </script>
 
 <div class="stage">
-<!-- <h1 class="stage__headline">{m.stage_headline()}</h1> -->
+	<section class="stage__hero" aria-labelledby="hero-headline">
+		<div class="stage__hero-copy">
+			<h1 id="hero-headline" class="stage__hero-headline">{m.stage_hero_headline()}</h1>
+			<p class="stage__hero-intro">{m.stage_hero_intro()}</p>
+			<a class="stage__hero-cta" href="#selected-work">{m.stage_hero_cta()}</a>
+		</div>
+
+		<div class="stage__hero-media">
+			<HeroReel
+				label={m.hero_reel_label()}
+				playLabel={m.hero_reel_play()}
+				pauseLabel={m.hero_reel_pause()}
+				muteLabel={m.hero_reel_mute()}
+				unmuteLabel={m.hero_reel_unmute()}
+			/>
+		</div>
+	</section>
+
 	<div class="stage__content_about">
 		<div class="stage__about">
 			<p class="stage__about_text">{m.stage_aboutText()}</p>

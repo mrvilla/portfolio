@@ -8,6 +8,23 @@
 	flex-direction: column;
 	min-height: 0;
 
+	&::before {
+		content: '';
+		position: fixed;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		z-index: 9;
+		height: calc(var(--assistant-dock-height, 4.5rem) + #{$spacing-16 * 2.75});
+		pointer-events: none;
+		background: linear-gradient(
+			to top,
+			var(--color-bg) 0%,
+			var(--color-bg) 32%,
+			transparent 100%
+		);
+	}
+
 	&__conversation {
 		flex: 1;
 		min-height: 0;
